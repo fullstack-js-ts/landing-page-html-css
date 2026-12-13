@@ -2,7 +2,7 @@
 
 Landing page institucional responsiva desenvolvida com foco em **HTML5 semântico**, **CSS3 moderno** (Flexbox, CSS Grid, variáveis customizadas e media queries) e organização de layout multi-seção, publicada em produção via **Netlify**.
 
-🔗 **Acesse o projeto online:** [magnovgomes-my-first-website.netlify.app](https://magnovgomes-my-first-website.netlify.app/)
+🔗 **Acesse o projeto online:** [magnovgomes-landing.netlify.app](https://magnovgomes-landing.netlify.app/)
 
 ---
 
